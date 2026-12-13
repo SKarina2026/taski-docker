@@ -20,7 +20,7 @@ taski-docker — веб-приложение (API + фронтенд) для у�
 ## Стек технологий
 
 - **Backend:** Python, Django, Django REST Framework, PostgreSQL
-- **Frontend:** [указать: React / Vue / чистый JS]
+- **Frontend:** React
 - **DevOps:** Docker, Docker Compose, GitHub Actions, Nginx
 - **Инструменты:** PowerShell (для локальной разработки), Git
 
@@ -32,10 +32,3 @@ taski-docker — веб-приложение (API + фронтенд) для у�
 - `.env` — переменные окружения (не коммить секреты в публичный репозиторий)
 - `docker-compose.yml` — оркестрация контейнеров
 - `Dockerfile*` — инструкции для сборки образов
-
-## Локальная установка и запуск
-
-1. Клонируй репозиторий:
-   ```powershell
-   git clone <URL-репозитория>
-   cd taski-docker

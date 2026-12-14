@@ -11,6 +11,8 @@ services:
   backend:
     image: karina1703/taski_backend
     env_file: .env
+    depends_on:
+      - db
     volumes:
       - static_volume:/backend_static
   frontend:
@@ -22,6 +24,9 @@ services:
   gateway:
     image: karina1703/taski_gateway
     env_file: .env
+    depends_on:
+      - backend
+      - frontend
     volumes:
       - static_volume:/staticfiles/
     ports:

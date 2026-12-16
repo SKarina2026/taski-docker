@@ -33,4 +33,4 @@ services:
       - static_volume:/staticfiles/
     ports:
       - 8000:80
-    restart: always  
+    restart: always

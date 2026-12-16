@@ -8,6 +8,7 @@ services:
     env_file: .env
     volumes:
       - pg_data_production:/var/lib/postgresql/data
+    restart: always  
   backend:
     image: karina1703/taski_backend
     env_file: .env
@@ -15,6 +16,7 @@ services:
       - db
     volumes:
       - static_volume:/backend_static
+    restart: always  
   frontend:
     image: karina1703/taski_frontend
     env_file: .env
@@ -31,3 +33,4 @@ services:
       - static_volume:/staticfiles/
     ports:
       - 8000:80
+    restart: always
